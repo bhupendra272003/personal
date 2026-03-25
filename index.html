@@ -1,0 +1,654 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>Bestie's Midnight Romance | Shayari Collection</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        /* DREAMY NIGHT SKY BACKGROUND - DARK ROMANTIC VIBE */
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            min-height: 100vh;
+            background: linear-gradient(145deg, #0a0f1e 0%, #0e1a2a 30%, #1a2a3a 70%, #0f1a2a 100%);
+            position: relative;
+            overflow-x: hidden;
+        }
+        /* Star background */
+        
+        .stars-bg {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 1;
+            overflow: hidden;
+        }
+        
+        .star {
+            position: absolute;
+            background: white;
+            border-radius: 50%;
+            animation: twinkle linear infinite;
+        }
+        
+        @keyframes twinkle {
+            0%,
+            100% {
+                opacity: 0.2;
+                transform: scale(1);
+            }
+            50% {
+                opacity: 1;
+                transform: scale(1.2);
+            }
+        }
+        /* floating moon glow */
+        
+        .moon-glow {
+            position: fixed;
+            top: 20px;
+            right: 30px;
+            width: 120px;
+            height: 120px;
+            background: radial-gradient(circle, rgba(255, 235, 190, 0.2) 0%, rgba(255, 215, 150, 0.05) 70%);
+            border-radius: 50%;
+            pointer-events: none;
+            z-index: 1;
+            animation: floatMoon 8s ease-in-out infinite;
+        }
+        
+        @keyframes floatMoon {
+            0%,
+            100% {
+                transform: translateY(0px);
+            }
+            50% {
+                transform: translateY(-15px);
+            }
+        }
+        
+        .main-wrapper {
+            position: relative;
+            z-index: 10;
+            max-width: 1300px;
+            margin: 0 auto;
+            padding: 1.5rem 1.8rem 4rem;
+        }
+        
+        .hero-section {
+            text-align: center;
+            margin-bottom: 2rem;
+            animation: gentleRise 0.8s ease-out;
+        }
+        
+        @keyframes gentleRise {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .hero-section h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 3.2rem;
+            background: linear-gradient(135deg, #f5b7b0, #e89f9f, #ffd6a5);
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+            text-shadow: 0 0 30px rgba(255, 180, 150, 0.3);
+        }
+        
+        .hero-section p {
+            font-size: 1.1rem;
+            color: #d4b59e;
+            font-weight: 500;
+            margin-top: 8px;
+            background: rgba(0, 0, 0, 0.3);
+            backdrop-filter: blur(5px);
+            display: inline-block;
+            padding: 0.4rem 1.8rem;
+            border-radius: 60px;
+        }
+        
+        .vibe-cards {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 1.8rem;
+            margin: 2.5rem 0 3rem;
+        }
+        
+        .rom-card {
+            background: rgba(20, 20, 40, 0.7);
+            backdrop-filter: blur(10px);
+            border-radius: 50px 30px 50px 30px;
+            padding: 1.5rem 1.2rem;
+            width: 230px;
+            text-align: center;
+            transition: all 0.4s cubic-bezier(0.2, 0.9, 0.4, 1.1);
+            border: 1px solid rgba(255, 200, 170, 0.3);
+            box-shadow: 0 20px 30px -10px rgba(0, 0, 0, 0.3);
+        }
+        
+        .rom-card:hover {
+            transform: translateY(-10px);
+            background: rgba(30, 30, 55, 0.85);
+            border-color: #ffb7b2;
+        }
+        
+        .rom-card i {
+            font-size: 2.4rem;
+            color: #e8aa8a;
+            margin-bottom: 12px;
+        }
+        
+        .rom-card h4 {
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: #f5cdb2;
+        }
+        
+        .rom-card p {
+            font-size: 0.85rem;
+            color: #c9ae9a;
+            margin-top: 8px;
+        }
+        
+        .shayari-container {
+            background: rgba(10, 15, 25, 0.65);
+            backdrop-filter: blur(15px);
+            border-radius: 70px;
+            padding: 2rem;
+            margin: 2rem 0;
+            box-shadow: 0 25px 45px rgba(0, 0, 0, 0.3), inset 0 1px 0 rgba(255, 255, 255, 0.1);
+            border: 1px solid rgba(255, 200, 170, 0.3);
+            position: relative;
+        }
+        
+        .leafy-deco {
+            position: absolute;
+            bottom: -10px;
+            left: -15px;
+            width: 120px;
+            height: 120px;
+            pointer-events: none;
+            z-index: 2;
+            opacity: 0.6;
+        }
+        
+        .leafy-deco.right-leaf {
+            left: auto;
+            right: -15px;
+            top: -10px;
+            bottom: auto;
+            transform: scaleX(-1) rotate(15deg);
+        }
+        
+        .leaf-icon-big {
+            font-size: 4.5rem;
+            color: #6f9e7c;
+            filter: drop-shadow(0 6px 12px rgba(0, 0, 0, 0.2));
+        }
+        
+        .small-vine {
+            font-size: 2.2rem;
+            margin-left: -15px;
+            color: #558b6e;
+        }
+        
+        .shayari-tab-bar {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            margin-bottom: 2rem;
+            position: relative;
+            z-index: 15;
+        }
+        
+        .shayari-tab {
+            background: rgba(30, 30, 50, 0.8);
+            border: 1px solid rgba(255, 180, 140, 0.4);
+            padding: 0.8rem 2.2rem;
+            font-size: 1.2rem;
+            font-weight: 600;
+            font-family: 'Playfair Display', serif;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            color: #ecc9af;
+            backdrop-filter: blur(4px);
+        }
+        
+        .shayari-tab.active {
+            background: linear-gradient(135deg, #c47a6a, #b55b5b);
+            color: white;
+            border-color: #ffcfb0;
+            box-shadow: 0 8px 20px rgba(196, 122, 106, 0.4);
+        }
+        
+        .shayari-tab:hover {
+            transform: translateY(-2px);
+        }
+        
+        .shayari-tab i {
+            margin-right: 8px;
+        }
+        
+        .shayari-stage {
+            background: rgba(0, 0, 0, 0.4);
+            border-radius: 55px;
+            padding: 2rem;
+            margin: 0.5rem 0;
+        }
+        
+        .shayari-text-card {
+            font-size: 1.3rem;
+            line-height: 1.8;
+            text-align: center;
+            font-weight: 500;
+            color: #fae6d9;
+            background: rgba(20, 20, 40, 0.7);
+            padding: 2rem 1.8rem;
+            border-radius: 45px;
+            border-left: 6px solid #e8aa8a;
+            border-right: 6px solid #c47a6a;
+            font-family: 'Poppins', sans-serif;
+            word-break: break-word;
+            white-space: pre-line;
+        }
+        
+        .shayari-author {
+            text-align: right;
+            margin-top: 1.2rem;
+            font-style: italic;
+            color: #e8c6ae;
+            font-weight: 500;
+            padding-right: 1rem;
+            font-size: 0.95rem;
+        }
+        
+        .shayari-nav {
+            display: flex;
+            justify-content: center;
+            gap: 1.6rem;
+            margin-top: 1.8rem;
+        }
+        
+        .nav-circle {
+            background: rgba(30, 30, 50, 0.8);
+            border: 1px solid rgba(255, 180, 140, 0.5);
+            font-size: 1rem;
+            padding: 0.7rem 1.8rem;
+            border-radius: 50px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s;
+            color: #ecc9af;
+        }
+        
+        .nav-circle:hover {
+            background: #c47a6a;
+            color: white;
+            transform: scale(0.97);
+            border-color: transparent;
+        }
+        
+        .music-pulse {
+            position: fixed;
+            bottom: 25px;
+            right: 25px;
+            background: rgba(30, 30, 50, 0.85);
+            backdrop-filter: blur(12px);
+            border-radius: 50px;
+            padding: 12px 20px;
+            cursor: pointer;
+            z-index: 99;
+            font-weight: 600;
+            color: #f5cdb2;
+            border: 1px solid rgba(255, 200, 170, 0.4);
+            transition: all 0.2s;
+        }
+        
+        .heart-float {
+            position: fixed;
+            font-size: 1rem;
+            pointer-events: none;
+            z-index: 5;
+            animation: floatHeartUp 7s linear forwards;
+            color: #ffb6a3;
+        }
+        
+        @keyframes floatHeartUp {
+            0% {
+                transform: translateY(0) rotate(0deg);
+                opacity: 0.8;
+            }
+            100% {
+                transform: translateY(-100vh) rotate(25deg);
+                opacity: 0;
+            }
+        }
+        
+        @media (max-width: 680px) {
+            .hero-section h1 {
+                font-size: 2rem;
+            }
+            .shayari-text-card {
+                font-size: 1rem;
+                padding: 1.2rem;
+            }
+            .shayari-tab {
+                font-size: 0.9rem;
+                padding: 0.5rem 1rem;
+            }
+            .nav-circle {
+                padding: 0.5rem 1rem;
+                font-size: 0.85rem;
+            }
+        }
+        
+        footer {
+            text-align: center;
+            margin-top: 3rem;
+            color: #d4b59e;
+            background: rgba(0, 0, 0, 0.3);
+            backdrop-filter: blur(4px);
+            padding: 0.8rem;
+            border-radius: 50px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="stars-bg" id="starsContainer"></div>
+    <div class="moon-glow"></div>
+    <div id="heartRainContainer" style="position:fixed; top:0; left:0; width:100%; height:100%; pointer-events:none; z-index:3;"></div>
+
+    <div class="main-wrapper">
+        <div class="hero-section">
+            <h1>🌙 Midnight Romance 🌙</h1>
+            <p><i class="fas fa-moon"></i> Teri baaton ka asar dil mein halka sa machal raha hai <i class="fas fa-star"></i></p>
+        </div>
+
+        <div class="vibe-cards">
+            <div class="rom-card"><i class="fas fa-crown"></i>
+                <h4>Royal Bond</h4>
+                <p>We rule each other's hearts with kindness & chaos.</p>
+            </div>
+            <div class="rom-card"><i class="fas fa-infinity"></i>
+                <h4>Endless Story</h4>
+                <p>Raat ki thandi hawa aur tera khayal</p>
+            </div>
+            <div class="rom-card"><i class="fas fa-feather-alt"></i>
+                <h4>Whispered Vows</h4>
+                <p>Dil karta hai is chandni raat mein bas tera haath ho</p>
+            </div>
+        </div>
+
+        <div class="shayari-container">
+            <div class="leafy-deco">
+                <i class="fas fa-leaf leaf-icon-big"></i>
+                <i class="fas fa-seedling small-vine"></i>
+            </div>
+            <div class="leafy-deco right-leaf">
+                <i class="fas fa-pagelines leaf-icon-big"></i>
+                <i class="fas fa-spa small-vine"></i>
+            </div>
+
+            <div class="shayari-tab-bar">
+                <button class="shayari-tab active" id="romanticTabBtn"><i class="fas fa-heart"></i> 💕 Romantic Shayari</button>
+                <button class="shayari-tab" id="motivatedTabBtn"><i class="fas fa-bolt"></i> 🔥 Sigma Motivated</button>
+            </div>
+
+            <div class="shayari-stage">
+                <div class="shayari-text-card" id="shayariTextDisplay"></div>
+                <div class="shayari-author" id="shayariAuthorDisplay">✨</div>
+            </div>
+
+            <div class="shayari-nav">
+                <button class="nav-circle" id="prevShayariBtn"><i class="fas fa-chevron-left"></i> Previous</button>
+                <button class="nav-circle" id="nextShayariBtn">Next <i class="fas fa-chevron-right"></i></button>
+            </div>
+        </div>
+        <footer>🌿 रात की खामोशी में तेरा ज़िक्र हो जाए • चाँद की रोशनी में तेरा चेहरा नज़र आए 🌿</footer>
+    </div>
+
+    <div class="music-pulse" id="musicToggle">
+        <i class="fas fa-music"></i> <span id="musicStatus">🌙 Night Mood</span>
+    </div>
+
+    <script>
+        // ======================== ROMANTIC SHAYARI (12 Verses with Emojis) ========================
+        const romanticShayariList = [{
+            text: "🌙✨ Adhi raat ka nasha, chand bhi dheere jal raha hai,\nTeri baaton ka asar dil mein halka sa machal raha hai…\nDoor ho kar bhi itna kareeb mehsoos hoti ho,\nJaise hawa ka har jhonka tera naam padh raha hai… 😌✨",
+            author: "🌙 Midnight Musings"
+        }, {
+            text: "🌙🍃 Raat ki thandi hawa aur tera khayal,\nDil ko bana deta hai thoda sa behka hua sa haal…\nSochta hoon agar tu paas hoti is pal,\nToh shayad chand bhi sharma kar chhup jata badal ke taal… 🌙🙈",
+            author: "💫 Charming Night"
+        }, {
+            text: "❤️‍🔥🌌 Midnight mein tera zikr karna aadat si ho gayi,\nKhud se hi chupke muskurana shararat si ho gayi…\nSochta hoon agar tu saamne aa jaye ek pal,\nToh raat bhar jagna bhi ibadat si ho gayi… ❤️‍🔥🌌",
+            author: "🌙 Eternal Vibe"
+        }, {
+            text: "🌙✨ Chand ki roshni bhi aaj kuch zyada hi narm hai,\nJaise usse bhi tere husn ka thoda sa karam hai…\nDil karta hai is khamosh raat mein,\nTujhe sochu… aur soch kar khud hi muskurana haram hai… 😏✨",
+            author: "🌙 Moonlit Dreams"
+        }, {
+            text: "❤️‍🔥🌙 Raat gehri hai aur khayal aur bhi gehre,\nLab chup hain par armaan thode se thehre…\nKaash tu is pal paas hoti mere,\nToh shayad baatein kam aur nazrein zyada kehre… ❤️‍🔥🌙",
+            author: "✨ Silent Whispers"
+        }, {
+            text: "❤️‍🔥🌌 Raat ki khamoshi mein tera zikr ho jaye,\nChand ki roshni mein tera chehra nazar aa jaye…\nDil karta hai aise hi baith kar sochu tujhe,\nAur subah hone tak bas tu hi tu yaad aaye… ❤️‍🔥🌌",
+            author: "🌙 Eternal Longing"
+        }, {
+            text: "🌙💫 Chand bhi aaj dheere-dheere muskurane laga,\nLagta hai tera khayal use bhi satane laga…\nRaat ki thandi hawa keh rahi hai chupke se,\nKoi hai jo tujhe is waqt bhi chahne laga… 🌙💫",
+            author: "✨ Heartfelt"
+        }, {
+            text: "😌❤️ Adhi raat ka ye sukoon bhi adhura lagta hai,\nJab tak tera naam hawaon mein na bikhar jaye…\nAankhon ko neend bhi tabhi aati hai,\nJab dil tera khayal lekar thak jaye… 😌❤️",
+            author: "🌙 Soulful Night"
+        }, {
+            text: "🌙🤍 Raat gehri hai, par baat adhuri nahi,\nTere bina koi bhi khushi poori nahi…\nDil karta hai is chandni raat mein,\nBas tera haath ho aur koi majboori nahi… 🌙🤍",
+            author: "💫 Eternal Bond"
+        }, {
+            text: "🌙✨ Teri yaadon ki chadar odhe raat guzar jaati hai,\nChand ki roshni mein teri hi baat guzar jaati hai…\nDil mein tere liye jo armaan hai,\nWoh aankhon se padhna, kabhi kitaab utar jaati hai… 😌❤️",
+            author: "🌙 Midnight Musings"
+        }, {
+            text: "🌙🌙 Raat ka sukoon, chand ki roshni, aur teri baat,\nTeenon milke karte hain dil ko narm aur saath…\nKaash tu hoti yahan mere paas,\nToh ye raat ban jaati jannat ki raat… ❤️‍🔥✨",
+            author: "🌙 Moonlight Whispers"
+        }, {
+            text: "✨🌙 Sochta hoon tujhe jab raat ki tanhai mein,\nKhud hi muskurane lagta hoon parchhai mein…\nTera saath mile ya na mile kismat se,\nPar tu rehti hai mere dil ki har gawahi mein… ❤️‍🔥",
+            author: "🌙 Heart's Song"
+        }];
+
+        // ======================== SIGMA MOTIVATED ROMANTIC SHAYARI (7 Verses) ========================
+        const motivatedShayariList = [{
+            text: "🔥🌌 Khamoshi mein mehnat karta hoon, shor mein naam hoga,\nAaj akela chal raha hoon, kal saath tera haath hoga…\nMohabbat bhi karta hoon aur sapne bhi saja raha hoon,\nMain woh nahi jo ruk jaye, main apna waqt bana raha hoon… 🔥🌌",
+            author: "❤️‍🔥 Sigma Hustle"
+        }, {
+            text: "❤️‍🔥🚀 Na main peeche mudta hoon, na dil ko kamzor hone deta hoon,\nTeri yaad ko bhi apni taqat banakar jeeta hoon…\nIshq mera shor nahi karta duniya mein,\nPar meri kamyabi ka har kadam tera zikr leta hoon… ❤️‍🔥🚀",
+            author: "✨ Power & Love"
+        }, {
+            text: "🌟💫 Main khud ko itna buland bana raha hoon,\nKi ek din tu khud meri taraf dekhe…\nMohabbat ka matlab sirf paas aana nahi,\nKabhi-kabhi door rehkar bhi apni pehchaan likhe… 🌟💫",
+            author: "🔥 Sigma Rise"
+        }, {
+            text: "🖤🔥 Sigma hoon, isliye jazbaat kam dikhata hoon,\nPar dil mein tera naam roz likhta hoon…\nDuniya ko jeetne ka junoon alag hai,\nAur tujhe paane ka sukoon alag rakhta hoon… 🖤🔥",
+            author: "❤️‍🔥 Silent Warrior"
+        }, {
+            text: "❤️‍🔥✨ Main rukta nahi, main jhukta nahi,\nMohabbat mein bhi main bikta nahi…\nTu mile ya na mile kismat ki baat hai,\nPar main apni kahani bina dare likhta hoon… ❤️‍🔥✨",
+            author: "⚡ Unstoppable"
+        }, {
+            text: "🔥🌙 Mohabbat ho toh aisi, jo hausla de,\nKamzor hona nahi, bulandi ka silsila de…\nMain khud ko ishq mein bhi khud se mila raha hoon,\nTujhe paana hai toh pehle khud ko jala raha hoon… 🔥🌙",
+            author: "✨ Phoenix Heart"
+        }, {
+            text: "💪❤️‍🔥 Main sigma hoon, meri pehchan alag hai,\nMohabbat bhi karoon toh andaaz alag hai…\nTere liye duniya jeet kar laaonga,\nKyunki meri manzil bhi tere saath alag hai… 💪❤️‍🔥",
+            author: "🌙 King's Vow"
+        }];
+
+        let currentMode = "romantic";
+        let romanticIndex = 0;
+        let motivatedIndex = 0;
+
+        const shayariTextDisplay = document.getElementById('shayariTextDisplay');
+        const shayariAuthorDisplay = document.getElementById('shayariAuthorDisplay');
+        const romanticTabBtn = document.getElementById('romanticTabBtn');
+        const motivatedTabBtn = document.getElementById('motivatedTabBtn');
+        const prevBtn = document.getElementById('prevShayariBtn');
+        const nextBtn = document.getElementById('nextShayariBtn');
+
+        function updateShayariDisplay() {
+            let currentItem;
+            if (currentMode === "romantic") {
+                currentItem = romanticShayariList[romanticIndex];
+            } else {
+                currentItem = motivatedShayariList[motivatedIndex];
+            }
+            shayariTextDisplay.innerHTML = currentItem.text.replace(/\n/g, '<br>');
+            shayariAuthorDisplay.innerHTML = `🍃 ${currentItem.author} 🍃`;
+
+            shayariTextDisplay.style.transform = "scale(0.98)";
+            setTimeout(() => {
+                shayariTextDisplay.style.transform = "scale(1)";
+            }, 150);
+        }
+
+        function switchToRomantic() {
+            currentMode = "romantic";
+            romanticTabBtn.classList.add("active");
+            motivatedTabBtn.classList.remove("active");
+            if (romanticIndex >= romanticShayariList.length) romanticIndex = 0;
+            updateShayariDisplay();
+        }
+
+        function switchToMotivated() {
+            currentMode = "motivated";
+            motivatedTabBtn.classList.add("active");
+            romanticTabBtn.classList.remove("active");
+            if (motivatedIndex >= motivatedShayariList.length) motivatedIndex = 0;
+            updateShayariDisplay();
+        }
+
+        function nextShayari() {
+            if (currentMode === "romantic") {
+                romanticIndex = (romanticIndex + 1) % romanticShayariList.length;
+            } else {
+                motivatedIndex = (motivatedIndex + 1) % motivatedShayariList.length;
+            }
+            updateShayariDisplay();
+        }
+
+        function previousShayari() {
+            if (currentMode === "romantic") {
+                romanticIndex = (romanticIndex - 1 + romanticShayariList.length) % romanticShayariList.length;
+            } else {
+                motivatedIndex = (motivatedIndex - 1 + motivatedShayariList.length) % motivatedShayariList.length;
+            }
+            updateShayariDisplay();
+        }
+
+        romanticTabBtn.addEventListener("click", switchToRomantic);
+        motivatedTabBtn.addEventListener("click", switchToMotivated);
+        nextBtn.addEventListener("click", nextShayari);
+        prevBtn.addEventListener("click", previousShayari);
+
+        switchToRomantic();
+
+        // Stars background
+        function generateStars() {
+            const starsContainer = document.getElementById('starsContainer');
+            starsContainer.innerHTML = '';
+            for (let i = 0; i < 250; i++) {
+                const star = document.createElement('div');
+                star.classList.add('star');
+                const size = Math.random() * 2.5 + 1;
+                star.style.width = size + 'px';
+                star.style.height = size + 'px';
+                star.style.top = Math.random() * 100 + '%';
+                star.style.left = Math.random() * 100 + '%';
+                star.style.animationDuration = Math.random() * 3 + 2 + 's';
+                star.style.animationDelay = Math.random() * 5 + 's';
+                starsContainer.appendChild(star);
+            }
+        }
+        generateStars();
+
+        function createHeart() {
+            const heartContainer = document.getElementById('heartRainContainer');
+            const heart = document.createElement('i');
+            heart.classList.add('fas', 'fa-heart', 'heart-float');
+            const size = Math.random() * 16 + 10;
+            heart.style.fontSize = size + 'px';
+            heart.style.left = Math.random() * 100 + '%';
+            heart.style.animationDuration = Math.random() * 5 + 6 + 's';
+            heart.style.opacity = Math.random() * 0.5 + 0.3;
+            heart.style.color = `hsl(${Math.random() * 20 + 350}, 70%, 65%)`;
+            heartContainer.appendChild(heart);
+            setTimeout(() => heart.remove(), 7000);
+        }
+        setInterval(createHeart, 1200);
+
+        let audioCtx = null;
+        let isMusicOn = false;
+        let musicOscillator = null;
+        let musicOsc2 = null;
+        const musicBtn = document.getElementById('musicToggle');
+        const musicStatusSpan = document.getElementById('musicStatus');
+
+        function startSoftMusic() {
+            if (!audioCtx) audioCtx = new(window.AudioContext || window.webkitAudioContext)();
+            if (audioCtx.state === 'suspended') audioCtx.resume();
+            if (isMusicOn) return;
+
+            const gain = audioCtx.createGain();
+            gain.gain.value = 0.08;
+            gain.connect(audioCtx.destination);
+
+            musicOscillator = audioCtx.createOscillator();
+            musicOscillator.type = 'sine';
+            musicOscillator.frequency.value = 220;
+            musicOscillator.connect(gain);
+            musicOscillator.start();
+
+            musicOsc2 = audioCtx.createOscillator();
+            musicOsc2.type = 'sine';
+            musicOsc2.frequency.value = 293.66;
+            musicOsc2.connect(gain);
+            musicOsc2.start();
+
+            isMusicOn = true;
+            musicStatusSpan.innerText = "🌙 Night Melody ON";
+            musicBtn.style.background = "rgba(100, 70, 80, 0.9)";
+        }
+
+        function stopSoftMusic() {
+            if (musicOscillator) {
+                musicOscillator.stop();
+                musicOsc2.stop();
+                musicOscillator = null;
+                musicOsc2 = null;
+                isMusicOn = false;
+                musicStatusSpan.innerText = "🌙 Night Mood";
+                musicBtn.style.background = "rgba(30, 30, 50, 0.85)";
+            }
+        }
+
+        musicBtn.addEventListener('click', () => {
+            if (!isMusicOn) startSoftMusic();
+            else stopSoftMusic();
+        });
+    </script>
+</body>
+
+</html>
